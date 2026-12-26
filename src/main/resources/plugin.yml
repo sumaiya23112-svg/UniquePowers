@@ -1,0 +1,14 @@
+name: UniquePowers
+version: 1.0.0
+main: com.phantrox.uniquepowers.UniquePowersPlugin
+api-version: '1.21'
+author: PhantroX
+description: Gives each player a unique real superpower upon joining.
+commands:
+  power:
+    description: View your unique superpower and how to use it
+    usage: /power
+  rerollpower:
+    description: Admin command to reroll a player's power
+    usage: /rerollpower <player>
+    permission: uniquepowers.admin
